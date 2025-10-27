@@ -1,0 +1,8 @@
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\ProductosApi.csproj.AssemblyReference.cache
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\ProductosApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\ProductosApi.AssemblyInfoInputs.cache
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\ProductosApi.AssemblyInfo.cs
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\ProductosApi.csproj.CoreCompileInputs.cache
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\ProductosApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\HOUSE10\ProductosApi\ProductosApi\obj\Debug\net9.0\ProductosApi.MvcApplicationPartsAssemblyInfo.cache
